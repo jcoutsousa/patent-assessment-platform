@@ -12,7 +12,7 @@ jobs:
     steps:
     - name: Dependabot metadata
       id: metadata
-      uses: dependabot/fetch-metadata@v1.6.0
+      uses: dependabot/fetch-metadata@v2.4.0
       with:
         github-token: "${{ secrets.GITHUB_TOKEN }}"
 
@@ -32,7 +32,7 @@ jobs:
 
     - name: Comment on major updates
       if: ${{ steps.metadata.outputs.update-type == 'version-update:semver-major' }}
-      uses: actions/github-script@v6
+      uses: actions/github-script@v8
       with:
         script: |
           github.rest.issues.createComment({
