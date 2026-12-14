@@ -1,6 +1,6 @@
 # Core FastAPI dependencies
-fastapi==0.116.1
-uvicorn[standard]==0.35.0
+fastapi==0.167.0
+uvicorn[standard]==0.56.0
 python-multipart==0.0.20
 
 # Database
@@ -22,8 +22,8 @@ pytesseract==0.3.13
 aiofiles==25.1.0
 
 # Data validation and serialization
-pydantic==2.11.9
-pydantic-settings==2.10.1
+pydantic==2.14.4
+pydantic-settings==2.16.4
 
 # HTTP client
 httpx==0.28.1
